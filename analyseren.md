@@ -4,4 +4,4 @@ Voor dit project heb ik gekozen voor de opdrachtgever OBA. Om me voor te bereide
 
 <img width="556" alt="briefing OBA voorbereiding" src="https://github.com/wingsvn/the-client-website/assets/144009709/34890d80-9c25-4686-9994-e45525e114b6">
 
-<img width="925" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/2b2a2fcc-b74c-4252-ae46-529f2c2aa351">
+

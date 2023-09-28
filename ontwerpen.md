@@ -10,3 +10,6 @@ Eerst heb ik een aantal ideeën geschetst in lof. Hier op heb ik feedback gevraa
 ![OBA hifi wireframe](https://github.com/wingsvn/the-client-website/assets/144009709/b0062cd4-10f6-43c7-b365-ed11036e95e0)
 
 ![OBA breakdownschets](https://github.com/wingsvn/the-client-website/assets/144009709/4fcb322a-f0d6-4e88-a491-482305350f28)
+
+Na de workshop van Suus heb ik mijn breakdownschets nog verder aangevuld met html elementen, waar ik nog over twijfelde.
+Omdat de opdrachtgever graag wilt dat we in een eerdere template project verder werken, heb ik besloten om een nieuwe breakdownschets te maken waarin ik mijn idee combineer met de bestaande design.

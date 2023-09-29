@@ -8,3 +8,6 @@ Na de briefing met de opdrachtgever heb ik met mede groepsgenoten een debriefing
 
 <img width="834" alt="Scherm­afbeelding 2023-09-27 om 21 55 14" src="https://github.com/wingsvn/the-client-website/assets/144009709/3e5c5a27-62be-4986-80ae-2a39edeb2e3f">
 
+<img width="917" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/45b11b96-e809-416a-a45f-4e31cb4ea782">
+
+

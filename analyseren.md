@@ -1,4 +1,4 @@
-##Briefing / Debriefing
+## Briefing / Debriefing
 Hier vindt je de analysefase van het development lifecycle.
 
 Voor dit project heb ik gekozen voor de opdrachtgever OBA. Om me voor te bereiden op de briefing met de opdrachtgever heb ik me ingelezen op de opdracht en ben ik nagegaan welke gegevens ik al heb of juist nog mis. 

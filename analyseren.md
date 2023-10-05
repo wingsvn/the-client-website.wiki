@@ -1,3 +1,4 @@
+### Briefing / Debriefing
 Hier vindt je de analysefase van het development lifecycle.
 
 Voor dit project heb ik gekozen voor de opdrachtgever OBA. Om me voor te bereiden op de briefing met de opdrachtgever heb ik me ingelezen op de opdracht en ben ik nagegaan welke gegevens ik al heb of juist nog mis. 
@@ -5,7 +6,7 @@ Voor dit project heb ik gekozen voor de opdrachtgever OBA. Om me voor te bereide
 
 Na de briefing met de opdrachtgever heb ik met mede groepsgenoten een debriefing geschreven, deze heb ik vervolgens opgestuurd naar de opdrachtgever met de vraag voor feedback om te kijken of ik alles goed begrepen heb. 
 
-**The client briefing / debriefing: OBA familie overzichtspagina**
+****The client briefing / debriefing: OBA familie overzichtspagina****
 
 **Contactgegevens**
 • Bedrijfsnaam: openbare bibliotheek van Amsterdam
@@ -52,12 +53,13 @@ Na de briefing met de opdrachtgever heb ik met mede groepsgenoten een debriefing
 • De website wordt nu voornamelijk gebruikt op de desktop. Er is wel een toename in mobiele gebruikers, dus de mobiele versie moet ook toegankelijk zijn. 
 
 
-Relatie met andere projecten
+**Relatie met andere projecten**
 • De pagina is een klein onderdeel van een groter systeem, namelijk van het mijn OBA platform.
 • Dit project is het voorwerk van de digitalisering van producten en diensten van de OBA.
 
-
+### Feedback op debriefing
 Feedback hebben we vervolgens ook gekregen, deze heb ik verwerkt en kan ik meenemen bij het ontwerpen van de nieuwe website.
+
 * Het is een gezamenlijke open ruimte, zowel OBA- als niet-OBA leden kunnen de ruimte gebruiken als **3rd space**.
 * Niet méér digitaal, maar **digitalisering** van producten en diensten.
 * Dit is project is een **voorbereiding op het nieuwe mijn OBA platform** waar producten en services ook digitaal te vinden zijn.

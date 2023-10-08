@@ -64,7 +64,7 @@ Feedback hebben we vervolgens ook gekregen, deze heb ik verwerkt en kan ik meene
 * Niet méér digitaal, maar **digitalisering** van producten en diensten.
 * Dit is project is een **voorbereiding op het nieuwe mijn OBA platform** waar producten en services ook digitaal te vinden zijn.
 * Doelgroep: gebruikers van familieabonnementen van de OBA, mensen van verschillende nationaliteiten, niveau digitale vaardigheid **én taalvaardigheid.**
-* **Mobile first:** Er is een toename in mobiele gebruikers, dus het is belangrijk dat de **mobiele versie eerst **opgezet wordt.
+* **Mobile first:** Er is een toename in mobiele gebruikers, dus het is belangrijk dat de mobiele versie eerstopgezet wordt.
 
 
 

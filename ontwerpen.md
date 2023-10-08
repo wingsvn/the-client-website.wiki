@@ -19,3 +19,15 @@ Eerst heb ik een aantal ideeën geschetst in lof. Hier op heb ik feedback gevraa
 
 Na de workshop van Suus heb ik mijn breakdownschets nog verder aangevuld met html elementen, waar ik nog over twijfelde.
 Omdat de opdrachtgever graag wilt dat we in een eerdere template project verder werken, heb ik besloten om een nieuwe breakdownschets te maken waarin ik mijn idee combineer met de bestaande design.
+
+29.09.2023
+
+Ik ben erachter gekomen dat ik de verkeerde userstory heb gebruikt. De nieuwe juiste, nieuwe userstory is: " ..." .
+Ik heb tijdens de les feedback ontvangen van studenten en docenten:
+
+* duidelijke en nette schetsen
+* de kleine icoontjes groter tekenen door een ingezoomde versie ervan naast je schets erbij te tekenen
+* tekst bij plaatjes toevoegen voor een betere toegankelijkheid
+* doordat je steeds kleine aanpassingen maakt in je schetsen, blijf je in dezelfde design hangen.
+
+Omdat de "nieuwe" userstory meerder webpagina's bevat, hebben we als OBA groep besloten om ieder afzonderlijk een webpagina maakt, welke we aan het eind toevoegen. Ik doe de pagina voor "in te leveren boeken". Ik ben opnieuw begonnen met het schetsen van een aantal lofi-wireframes. Ik heb vervolgens een design uitgekozen dat voor mijn realistisch was om mee te beginnen. 

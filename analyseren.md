@@ -1,3 +1,4 @@
+25.09.2023
 ## Briefing / Debriefing
 Hier vindt je de analysefase van het development lifecycle.
 
@@ -57,6 +58,7 @@ Na de briefing met de opdrachtgever heb ik met mede groepsgenoten een debriefing
 • De pagina is een klein onderdeel van een groter systeem, namelijk van het mijn OBA platform.
 • Dit project is het voorwerk van de digitalisering van producten en diensten van de OBA.
 
+27.09.2023
 ## Feedback op debriefing
 Feedback hebben we vervolgens ook gekregen, deze heb ik verwerkt en kan ik meenemen bij het ontwerpen van de nieuwe website.
 

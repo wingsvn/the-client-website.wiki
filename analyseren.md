@@ -1,5 +1,6 @@
 ## Briefing / Debriefing
 25.09.2023
+
 Hier vindt je de analysefase van het development lifecycle.
 
 Voor dit project heb ik gekozen voor de opdrachtgever OBA. Om me voor te bereiden op de briefing met de opdrachtgever heb ik me ingelezen op de opdracht en ben ik nagegaan welke gegevens ik al heb of juist nog mis. 
@@ -61,6 +62,7 @@ Na de briefing met de opdrachtgever heb ik met mede groepsgenoten een debriefing
 
 ## Feedback op debriefing
 27.09.2023
+
 Feedback hebben we vervolgens ook gekregen, deze heb ik verwerkt en kan ik meenemen bij het ontwerpen van de nieuwe website.
 
 * Het is een gezamenlijke open ruimte, zowel OBA- als niet-OBA leden kunnen de ruimte gebruiken als **3rd space**.

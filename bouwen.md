@@ -1,5 +1,7 @@
 Hier vindt je de bouwfase van de development lifecycle.
 
+28.09.2023
+
 Vanuit mijn breakdownschets heb ik geprobeerd een opzet te maken. Hiervoor heb ik voor nu nog alleen HTML gebruikt.
 
 <img width="876" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/cc34cb82-4bb3-4e6a-945f-6680f7e3db1c">

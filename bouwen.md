@@ -11,4 +11,11 @@ Vanuit mijn breakdownschets heb ik geprobeerd een opzet te maken met HTML.
 
 Ik heb de code van Amber (2e jaarsstudent) overgenomen in Github en vervolgens hier in verder gewerkt en een nieuwe pagina aangemaakt voor "mijn reserveringen".
 
+04.10.2023
+
+Vanuit de feedback van de opdrachtgever: "mobile first" wilde ik beginnen met het bouwen van de layout van de mobiele versie van de "in te leveren boeken" pagina. Maar ik wist niet zo goed hoe en ik kon beginnen met de opmaak. Ik heb Dorien om hulp gevraagd en met een aantal tips en een zetje, kon ik zelf aan de slag.
+
+Om "elementen" binnen het "artikel" juist in te delen heb ik CSS grid toegepast. Het was wel even puzzelen iedere keer met de waardes en de grid-areas indeling, maar uiteindelijk is het wel gelukt.
+
+
 

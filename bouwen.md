@@ -13,9 +13,19 @@ Ik heb de code van Amber (2e jaarsstudent) overgenomen in Github en vervolgens h
 
 04.10.2023
 
-Vanuit de feedback van de opdrachtgever: "mobile first" wilde ik beginnen met het bouwen van de layout van de mobiele versie van de "in te leveren boeken" pagina. Maar ik wist niet zo goed hoe en ik kon beginnen met de opmaak. Ik heb Dorien om hulp gevraagd en met een aantal tips en een zetje, kon ik zelf aan de slag.
+Vanuit de feedback van de opdrachtgever: "mobile first" wilde ik beginnen met het bouwen van de layout van de mobiele versie van de "in te leveren boeken" pagina. Maar ik wist niet zo goed hoe en ik kon beginnen met de opmaak. Ik heb Dorien om hulp gevraagd en met een aantal tips, kon ik zelf aan de slag.
 
-Om "elementen" binnen het "artikel" juist in te delen heb ik CSS grid toegepast. Het was wel even puzzelen iedere keer met de waardes en de grid-areas indeling, maar uiteindelijk is het wel gelukt.
+
+05.10.2023
+
+Vanuit de mobiele versie ben ik met behulp van mediaquery langzamerhand gaan werken naar een full-size desktop versie. Voor de mid-size versies, moest ik de lay-out wel weer veranderen. Om "elementen" binnen het "artikel" juist in te delen heb ik CSS grid toegepast. Het was wel even puzzelen iedere keer met de waardes en de grid-areas indeling, maar uiteindelijk is het wel gelukt. Om mijn steeds 2 artikelen naast elkaar te krijgen, heb ik nth-of-type en float gebruikt, ook hier moest ik steeds de waardes aanpassen en testen, omdat er niet genoeg ruimte was om de artikelen allemaal horizontaal naast elkaar te plaatsen. Ook feedback gekregen van een medestudent, dat mijn afbeelding heel groot is. En ik realiseerde me toen inderdaad dat het kleiner kon en te veel opviel. Dit heb ik toen aangepast. 
+
+
+08.10.2023
+Gewerkt aan de full-size desktop versie met mediaquery. Ook hier heb ik eerst nth-of-type en type: float gebruikt om 3 artikelen naast elkaar te krijgen, maar dat paste ook niet. Met flex is het gelukt om 3 artikelen naast elkaar te krijgen, dat ging allemaal een stuk makkelijker. Verder nog een terug button toegevoegd, alleen veranderde dit de lay-out van mijn andere buttton's. Nog eens naar mijn html code gekeken en met wat error en trial ben ik erachter gekomen dat de code voor mijn "verlengen" button en "terug" button, soort van dezelfde naam hadden. Ik heb de "terug" button een class gegeven, zodat ik hem individueel kon stijlen.
+
+ 
+
 
 
 

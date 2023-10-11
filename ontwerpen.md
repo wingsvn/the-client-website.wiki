@@ -47,7 +47,8 @@ Omdat de "nieuwe" userstory meerder webpagina's bevat, hebben we als OBA groep b
 
 ![image width="650"](https://github.com/wingsvn/the-client-website/assets/144009709/58efd46f-c5f9-429c-9c1c-eef6bf7dba21)
 
-![image](https://github.com/wingsvn/the-client-website/assets/144009709/3aa50564-86a6-43ad-8bcd-23ad85a33370)
+![image](https://github.com/wingsvn/the-client-website/assets/144009709/176c18f1-4452-41bc-a59f-fd7bec843eaf)
+
 
 ![image](https://github.com/wingsvn/the-client-website/assets/144009709/27994492-a5fa-46c3-86b2-48e2ce493896)
 

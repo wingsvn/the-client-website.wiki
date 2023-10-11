@@ -22,6 +22,7 @@ Vanuit de mobiele versie ben ik met behulp van mediaquery langzamerhand gaan wer
 
 
 08.10.2023
+
 Gewerkt aan de full-size desktop versie met mediaquery. Ook hier heb ik eerst nth-of-type en type: float gebruikt om 3 artikelen naast elkaar te krijgen, maar dat paste ook niet. Met flex is het gelukt om 3 artikelen naast elkaar te krijgen, dat ging allemaal een stuk makkelijker. Verder nog een terug button toegevoegd, alleen veranderde dit de lay-out van mijn andere buttton's. Nog eens naar mijn html code gekeken en met wat error en trial ben ik erachter gekomen dat de code voor mijn "verlengen" button en "terug" button, soort van dezelfde naam hadden. Ik heb de "terug" button een class gegeven, zodat ik hem individueel kon stijlen.
 
  

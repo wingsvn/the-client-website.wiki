@@ -13,7 +13,7 @@ Ik heb de code van Amber (2e jaarsstudent) overgenomen in Github en vervolgens h
 
 04.10.2023
 
-Vanuit de feedback van de opdrachtgever: "mobile first" wilde ik beginnen met het bouwen van de layout van de mobiele versie van de "in te leveren boeken" pagina. Maar ik wist niet zo goed hoe en ik kon beginnen met de opmaak. Ik heb Dorien om hulp gevraagd en met een aantal tips, kon ik zelf aan de slag.
+Vanuit de feedback van de opdrachtgever: "mobile first" wilde ik beginnen met het bouwen van de layout van de mobiele versie van de "in te leveren boeken" pagina. Maar ik wist niet zo goed hoe en ik kon beginnen met de opmaak. Ik heb Dorien om hulp gevraagd en met een aantal tips, kon ik zelf aan de slag. Ik heb ook nog een "verlengen" knop toegevoegd, deze was ik vergeten in mijn ontwerp te schetsen.
 
 
 05.10.2023

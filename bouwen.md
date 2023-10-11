@@ -20,6 +20,26 @@ Vanuit de feedback van de opdrachtgever: "mobile first" wilde ik beginnen met he
 
 Vanuit de mobiele versie ben ik met behulp van mediaquery langzamerhand gaan werken naar een full-size desktop versie. Voor de mid-size versies, moest ik de lay-out wel weer veranderen. Om "elementen" binnen het "artikel" juist in te delen heb ik CSS grid toegepast. Het was wel even puzzelen iedere keer met de waardes en de grid-areas indeling, maar uiteindelijk is het wel gelukt. Om mijn steeds 2 artikelen naast elkaar te krijgen, heb ik nth-of-type en float gebruikt, ook hier moest ik steeds de waardes aanpassen en testen, omdat er niet genoeg ruimte was om de artikelen allemaal horizontaal naast elkaar te plaatsen. Ook feedback gekregen van een medestudent, dat mijn afbeelding heel groot is. En ik realiseerde me toen inderdaad dat het kleiner kon en te veel opviel. Dit heb ik toen aangepast. 
 
+```CSS
+@media screen and (min-width:38em) {
+    article {
+       width: 90%;
+       margin: 0 auto;
+       margin-top: 2rem;
+       margin-bottom: 4rem;
+       font-size: 0.9rem;
+       display: grid;
+       grid-template-areas:
+        "image image title title"
+        "image image description description"
+        "image image date date"
+        "image image blank button"
+        "image image days button";
+        grid-template-columns: 1fr 0.8fr 1.2fr 7rem;
+        grid-template-rows: 0.1fr 1fr 3rem 1rem 2rem;
+    }
+```
+
 
 08.10.2023
 

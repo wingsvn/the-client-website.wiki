@@ -39,9 +39,19 @@ Ik heb tijdens de les feedback ontvangen van studenten en docenten:
 * doordat je steeds kleine aanpassingen maakt in je schetsen, blijf je in dezelfde design hangen.
 
 Omdat de "nieuwe" userstory meerder webpagina's bevat, hebben we als OBA groep besloten om ieder afzonderlijk een webpagina maakt, welke we aan het eind toevoegen. Ik doe de pagina voor "in te leveren boeken". Ik ben opnieuw begonnen met het schetsen van een aantal lofi-wireframes. Ik heb vervolgens een design uitgekozen dat voor mijn realistisch was om mee te beginnen. 
+![OBA 8 lofi wireframes I](https://github.com/wingsvn/the-client-website/assets/144009709/f5821919-3967-4ffd-9750-c56c0b721e5b)
 
+![OBA 8 lofi wireframes II](https://github.com/wingsvn/the-client-website/assets/144009709/46550cf0-3e8d-4bc4-a3d7-1e3ddcaa3ae5)
+
+![OBA hifi breakdown](https://github.com/wingsvn/the-client-website/assets/144009709/928e3942-b8ec-4a46-8a07-7eca79a1ad0d)
+
+![OBA hifi wireframe](https://github.com/wingsvn/the-client-website/assets/144009709/6f53866d-e36c-4501-825c-ed9332d6bd6d)
 
 Om CSS grid toe te passen voor de artikel indeling, oftewel mijn "in te leveren boeken", heb ik voor de artikel een layout breakdownschets gemaakt. Om visueel een beter idee te hebben hoe ik het met CSS grid kan indelen.
 
+![OBA article grid I](https://github.com/wingsvn/the-client-website/assets/144009709/fc18d176-f718-4772-887e-702e23aabbd9)
 
+![OBA article grid II](https://github.com/wingsvn/the-client-website/assets/144009709/7fbf3f9e-fadd-4467-8d84-12034a79695c)
+
+![OBA article grid III](https://github.com/wingsvn/the-client-website/assets/144009709/5e4061a2-19ed-4f99-a9cf-fd967ceb5ef7)
 

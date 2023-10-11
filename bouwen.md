@@ -25,10 +25,8 @@ Vanuit de mobiele versie ben ik met behulp van mediaquery langzamerhand gaan wer
 
 Gewerkt aan de full-size desktop versie met mediaquery. Ook hier heb ik eerst nth-of-type en type: float gebruikt om 3 artikelen naast elkaar te krijgen, maar dat paste ook niet. Met flex is het gelukt om 3 artikelen naast elkaar te krijgen, dat ging allemaal een stuk makkelijker. Verder nog een terug button toegevoegd, alleen veranderde dit de lay-out van mijn andere buttton's. Nog eens naar mijn html code gekeken en met wat error en trial ben ik erachter gekomen dat de code voor mijn "verlengen" button en "terug" button, soort van dezelfde naam hadden. Ik heb de "terug" button een class gegeven, zodat ik hem individueel kon stijlen.
 
-<img width="323" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/5d63e5e4-ccf3-4766-8667-e92b27bd7d59">
 
 ``` css
-
 /*article:nth-of-type(1n) {
         float:left;
         margin: 1rem;
@@ -42,7 +40,6 @@ Gewerkt aan de full-size desktop versie met mediaquery. Ook hier heb ik eerst nt
         display: flex;
         flex-flow: row wrap;
     }
-
 ```
 
 

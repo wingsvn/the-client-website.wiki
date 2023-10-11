@@ -1,1 +1,2 @@
-Ik heb doorlopend mijn website getest, met nadruk op de mediaqueries voor de verschillende screensizes, de buttons en darkmode.
+Ik heb doorlopend mijn website getest tijdens het coderen, met nadruk op de mediaqueries voor de verschillende screensizes, de buttons en darkmode.
+Ook heb ik mijn website getest via tablet en mobiel. Mobiel kwam het toch minder mooi uit.

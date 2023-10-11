@@ -22,7 +22,15 @@ Omdat de opdrachtgever graag wilt dat we in een eerdere template project verder 
 
 29.09.2023
 
-Ik ben erachter gekomen dat ik de verkeerde userstory heb gebruikt. De nieuwe juiste, nieuwe userstory is: " ..." .
+Ik ben erachter gekomen dat ik de verkeerde userstory heb gebruikt. De nieuwe juiste, nieuwe userstory is: "Toon in een overzicht alle abonnementen van een familie met een verwijzing naar een indiviueel profiel van elk familielid, met de volgende functies:
+* overzichtspagina van de familieleden
+
+* beschikbare diensten
+
+* laatst geleende boeken
+
+* in te leveren boeken om boete te voorkomen"
+
 Ik heb tijdens de les feedback ontvangen van studenten en docenten:
 
 * duidelijke en nette schetsen

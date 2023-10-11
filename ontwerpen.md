@@ -58,3 +58,7 @@ Om CSS grid toe te passen voor de artikel indeling, oftewel mijn "in te leveren 
 
 ![image](https://github.com/wingsvn/the-client-website/assets/144009709/0bd75f56-6c0c-4d1c-af82-66299bc92e92 {width="400"})
 
+<img src="https://github.com/wingsvn/the-client-website/assets/144009709/29ab3baa-8853-4c4e-b5af-d9368cb5a885" width="100" height="100">
+
+<img src="https://github.com/wingsvn/the-client-website/assets/144009709/0bd75f56-6c0c-4d1c-af82-66299bc92e92" width="100" height="100">
+

@@ -39,19 +39,19 @@ Ik heb tijdens de les feedback ontvangen van studenten en docenten:
 * doordat je steeds kleine aanpassingen maakt in je schetsen, blijf je in dezelfde design hangen.
 
 Omdat de "nieuwe" userstory meerder webpagina's bevat, hebben we als OBA groep besloten om ieder afzonderlijk een webpagina maakt, welke we aan het eind toevoegen. Ik doe de pagina voor "in te leveren boeken". Ik ben opnieuw begonnen met het schetsen van een aantal lofi-wireframes. Ik heb vervolgens een design uitgekozen dat voor mijn realistisch was om mee te beginnen. 
-![OBA 8 lofi wireframes I](https://github.com/wingsvn/the-client-website/assets/144009709/f5821919-3967-4ffd-9750-c56c0b721e5b)
 
-![OBA 8 lofi wireframes II](https://github.com/wingsvn/the-client-website/assets/144009709/46550cf0-3e8d-4bc4-a3d7-1e3ddcaa3ae5)
+<img width="725" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/4f0a15c7-e126-4f2c-b5ec-3ab3598aeeea">
 
-![OBA hifi breakdown](https://github.com/wingsvn/the-client-website/assets/144009709/928e3942-b8ec-4a46-8a07-7eca79a1ad0d)
+![image](https://github.com/wingsvn/the-client-website/assets/144009709/58efd46f-c5f9-429c-9c1c-eef6bf7dba21)
 
-![OBA hifi wireframe](https://github.com/wingsvn/the-client-website/assets/144009709/6f53866d-e36c-4501-825c-ed9332d6bd6d)
+![image](https://github.com/wingsvn/the-client-website/assets/144009709/3aa50564-86a6-43ad-8bcd-23ad85a33370)
+
+![image](https://github.com/wingsvn/the-client-website/assets/144009709/27994492-a5fa-46c3-86b2-48e2ce493896)
+
 
 Om CSS grid toe te passen voor de artikel indeling, oftewel mijn "in te leveren boeken", heb ik voor de artikel een layout breakdownschets gemaakt. Om visueel een beter idee te hebben hoe ik het met CSS grid kan indelen.
 
-![OBA article grid I](https://github.com/wingsvn/the-client-website/assets/144009709/fc18d176-f718-4772-887e-702e23aabbd9)
+![image](https://github.com/wingsvn/the-client-website/assets/144009709/29ab3baa-8853-4c4e-b5af-d9368cb5a885)
 
-![OBA article grid II](https://github.com/wingsvn/the-client-website/assets/144009709/7fbf3f9e-fadd-4467-8d84-12034a79695c)
-
-![OBA article grid III](https://github.com/wingsvn/the-client-website/assets/144009709/5e4061a2-19ed-4f99-a9cf-fd967ceb5ef7)
+![image](https://github.com/wingsvn/the-client-website/assets/144009709/0bd75f56-6c0c-4d1c-af82-66299bc92e92)
 

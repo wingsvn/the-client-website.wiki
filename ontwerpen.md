@@ -39,3 +39,9 @@ Ik heb tijdens de les feedback ontvangen van studenten en docenten:
 * doordat je steeds kleine aanpassingen maakt in je schetsen, blijf je in dezelfde design hangen.
 
 Omdat de "nieuwe" userstory meerder webpagina's bevat, hebben we als OBA groep besloten om ieder afzonderlijk een webpagina maakt, welke we aan het eind toevoegen. Ik doe de pagina voor "in te leveren boeken". Ik ben opnieuw begonnen met het schetsen van een aantal lofi-wireframes. Ik heb vervolgens een design uitgekozen dat voor mijn realistisch was om mee te beginnen. 
+
+
+Om CSS grid toe te passen voor de artikel indeling, oftewel mijn "in te leveren boeken", heb ik voor de artikel een layout breakdownschets gemaakt. Om visueel een beter idee te hebben hoe ik het met CSS grid kan indelen.
+
+
+

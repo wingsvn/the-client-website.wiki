@@ -54,11 +54,7 @@ Omdat de "nieuwe" userstory meerder webpagina's bevat, hebben we als OBA groep b
 
 Om CSS grid toe te passen voor de artikel indeling, oftewel mijn "in te leveren boeken", heb ik voor de artikel een layout breakdownschets gemaakt. Om visueel een beter idee te hebben hoe ik het met CSS grid kan indelen.
 
-![image](https://github.com/wingsvn/the-client-website/assets/144009709/29ab3baa-8853-4c4e-b5af-d9368cb5a885 {width="400"})
+<img src="https://github.com/wingsvn/the-client-website/assets/144009709/29ab3baa-8853-4c4e-b5af-d9368cb5a885" width="300">
 
-![image](https://github.com/wingsvn/the-client-website/assets/144009709/0bd75f56-6c0c-4d1c-af82-66299bc92e92 {width="400"})
-
-<img src="https://github.com/wingsvn/the-client-website/assets/144009709/29ab3baa-8853-4c4e-b5af-d9368cb5a885" width="100" height="100">
-
-<img src="https://github.com/wingsvn/the-client-website/assets/144009709/0bd75f56-6c0c-4d1c-af82-66299bc92e92" width="100" height="100">
+<img src="https://github.com/wingsvn/the-client-website/assets/144009709/0bd75f56-6c0c-4d1c-af82-66299bc92e92" width="300">
 

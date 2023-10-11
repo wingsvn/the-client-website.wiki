@@ -12,9 +12,9 @@ Na de briefing met de opdrachtgever heb ik met mede groepsgenoten een debriefing
 
 **Contactgegevens**
 
-• Bedrijfsnaam: openbare bibliotheek van Amsterdam
+* Bedrijfsnaam: openbare bibliotheek van Amsterdam
 
-• Voor-en achternaam contactpersoon: Mark Vos
+* Voor-en achternaam contactpersoon: Mark Vos
 
 • Contactgegevens van contactpersoon: *** 
 

@@ -40,16 +40,16 @@ Ik heb tijdens de les feedback ontvangen van studenten en docenten:
 
 Omdat de "nieuwe" userstory meerder webpagina's bevat, hebben we als OBA groep besloten om ieder afzonderlijk een webpagina maakt, welke we aan het eind toevoegen. Ik doe de pagina voor "in te leveren boeken". Ik ben opnieuw begonnen met het schetsen van een aantal lofi-wireframes. Ik heb vervolgens een design uitgekozen dat voor mijn realistisch was om mee te beginnen. 
 
-<img width="725" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/4f0a15c7-e126-4f2c-b5ec-3ab3598aeeea">
+<img width="650" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/4f0a15c7-e126-4f2c-b5ec-3ab3598aeeea">
 
-<img width="718" alt="Scherm­afbeelding 2023-10-11 om 22 13 55" src="https://github.com/wingsvn/the-client-website/assets/144009709/e9c542bb-58da-4c9e-ac4b-0429ff017fde">
+<img width="650" alt="Scherm­afbeelding 2023-10-11 om 22 13 55" src="https://github.com/wingsvn/the-client-website/assets/144009709/e9c542bb-58da-4c9e-ac4b-0429ff017fde">
 
 
-![image width="650"](https://github.com/wingsvn/the-client-website/assets/144009709/58efd46f-c5f9-429c-9c1c-eef6bf7dba21)
+<img width="650" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/a06a48da-3005-49ce-ba57-5c9c7b43af57">
 
-<img width="743" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/a08e3786-91d1-4cfd-ac49-594fbe4fc2a1">
+<img width="650" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/a08e3786-91d1-4cfd-ac49-594fbe4fc2a1">
 
-<img width="745" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/c2c3d900-a97c-4594-81d0-8258c8b1fc5d">
+<img width="650" alt="image" src="https://github.com/wingsvn/the-client-website/assets/144009709/c2c3d900-a97c-4594-81d0-8258c8b1fc5d">
 
 
 Om CSS grid toe te passen voor de artikel indeling, oftewel mijn "in te leveren boeken", heb ik voor de artikel een layout breakdownschets gemaakt. Om visueel een beter idee te hebben hoe ik het met CSS grid kan indelen.

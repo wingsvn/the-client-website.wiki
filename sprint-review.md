@@ -1,6 +1,17 @@
 12.10.2023
 
-Ik heb samen met de OBA groep een sprint review gehad met de opdrachtgever en vormgever van OBA, namelijk Mark en Bas. Mijn groepje met wie ik samen had gewerkt, mocht als eerst onze resultaat presenteren. Wij hebben allemaal ons verhaal gedaan over ons eigen gedeelte en ook individueel feedback gekregen. Dit is de feedback dat ik op mijn werk heb gekregen:
+Ik heb samen met de OBA groep een sprint review gehad met de opdrachtgever en vormgever van OBA, namelijk Mark en Bas. Mijn groepje met wie ik samen had gewerkt, mocht als eerst onze resultaat presenteren. We hebben eerst de userstory er nog eens bij gehaald:
+"Toon in een overzicht alle abonnementen van een familie met een verwijzing naar een indiviueel profiel van elk familielid, met de volgende functies:
+
+overzichtspagina van de familieleden
+
+beschikbare diensten
+
+laatst geleende boeken
+
+in te leveren boeken om boete te voorkomen"
+
+Vervolgens hebben wij allemaal ons verhaal gedaan over ons eigen gedeelte en ook individueel feedback gekregen. Dit is de feedback dat ik op mijn werk heb gekregen:
 
 * De vormgeving is goed.
 * Minder tekst door padding te gebruiken, of misschien zelfs de tekst verwijderen.

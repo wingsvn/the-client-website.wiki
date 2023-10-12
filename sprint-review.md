@@ -11,6 +11,8 @@ laatst geleende boeken
 
 in te leveren boeken om boete te voorkomen"
 
+<img width="800" alt="OBA desktop version" src="https://github.com/wingsvn/the-client-website/assets/144009709/7b997d28-d85d-4912-8838-f05c4089910d">
+
 Vervolgens hebben wij allemaal ons verhaal gedaan over ons eigen gedeelte en ook individueel feedback gekregen. Dit is de feedback dat ik op mijn werk heb gekregen:
 
 * De vormgeving is goed.

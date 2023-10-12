@@ -13,14 +13,10 @@ Na de briefing met de opdrachtgever heb ik met mede groepsgenoten een debriefing
 **Contactgegevens**
 
 * Bedrijfsnaam: openbare bibliotheek van Amsterdam
-
 * Voor-en achternaam contactpersoon: Mark Vos
-
-• Contactgegevens van contactpersoon: *** 
-
-• Datum aanvraag: 25 september 2023
-
-• Datum oplevering: 13 oktober 2023
+* Contactgegevens van contactpersoon: *** 
+* Datum aanvraag: 25 september 2023
+* Datum oplevering: 13 oktober 2023
 
 **Achtergrondinformatie**
 

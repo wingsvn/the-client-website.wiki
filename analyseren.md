@@ -96,5 +96,16 @@ Feedback hebben we vervolgens ook gekregen, deze heb ik verwerkt en kan ik meene
 * Doelgroep: gebruikers van familieabonnementen van de OBA, mensen van verschillende nationaliteiten, niveau digitale vaardigheid **én taalvaardigheid.**
 * **Mobile first:** Er is een toename in mobiele gebruikers, dus het is belangrijk dat de mobiele versie eerstopgezet wordt.
 
+# Userstory
+
+userstory: "Toon in een overzicht alle abonnementen van een familie met een verwijzing naar een indiviueel profiel van elk familielid, met de volgende functies:
+
+overzichtspagina van de familieleden
+
+beschikbare diensten
+
+laatst geleende boeken
+
+in te leveren boeken om boete te voorkomen"
 
 

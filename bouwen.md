@@ -1,5 +1,7 @@
 Hier vindt je de bouwfase van de development lifecycle.
 
+## bouwen
+
 28.09.2023
 
 Vanuit mijn breakdownschets heb ik geprobeerd een opzet te maken met HTML.
@@ -61,6 +63,41 @@ Gewerkt aan de full-size desktop versie met mediaquery. Ook hier heb ik eerst nt
         flex-flow: row wrap;
     }
 ```
+
+## cleancode conventies
+09.10.2023
+
+Ik heb gekozen om de volgende conventies aan te houden in mijn code.
+
+* rule separation: 1 tab voor inspringen & 1 regel voor ademruimte.
+```HTML  <div class="text"><img src="./images/oba.png" alt="OBA logo"></div>
+
+            <div class="uitleningen">
+                <button class="account"><img src="https://i.ibb.co/4PmHHJc/user-icon.png" style="width: 3rem"></button>
+                <h1>Mijn Uitleningen</h1>
+                <h6>in te leveren boeken: 6</h6>
+            </div>
+```
+
+* multimedia fall back: indien mogelijk alt gebruiken om images te beschrijven.
+```HTML  <img src="https://i.ibb.co/V35Kzg2/cover-born-a-crime.jpg" alt="Born A Crime"> ```
+
+* avoid using unnecessary ancestor selectors.
+```CSS 
+.uitleningen { '''
+
+* single space between property and value
+```CSS
+margin-left: 1rem; ```
+
+* declaration block separation
+```CSS
+.terug:active {
+    background-color: white;
+    color: black;
+} ```
+
+* use only lower case for code
 
 
 

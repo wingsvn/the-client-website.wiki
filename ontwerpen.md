@@ -17,6 +17,9 @@ Eerst heb ik een aantal ideeën geschetst in lof. Hier op heb ik feedback gevraa
 Na de workshop van Suus heb ik mijn breakdownschets nog verder aangevuld met html elementen, waar ik nog over twijfelde.
 Omdat de opdrachtgever graag wilt dat we in een eerdere format verder werken, heb ik besloten om een nieuwe breakdownschets te maken waarin ik mijn idee combineer met de bestaande design.
 
+![image](https://github.com/wingsvn/the-client-website/assets/144009709/5940da33-6945-40d4-9b0d-5bac7ffcec94)
+
+
 29.09.2023
 
 Ik ben erachter gekomen dat ik de verkeerde userstory heb gebruikt. De nieuwe juiste, nieuwe userstory is: "Toon in een overzicht alle abonnementen van een familie met een verwijzing naar een indiviueel profiel van elk familielid, met de volgende functies:

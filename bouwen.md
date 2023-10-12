@@ -70,6 +70,7 @@ Gewerkt aan de full-size desktop versie met mediaquery. Ook hier heb ik eerst nt
 Ik heb gekozen om de volgende conventies aan te houden in mijn code.
 
 * rule separation: 1 tab voor inspringen & 1 regel voor ademruimte.
+
 ```HTML
   <div class="text"><img src="./images/oba.png" alt="OBA logo"></div>
 
@@ -81,6 +82,7 @@ Ik heb gekozen om de volgende conventies aan te houden in mijn code.
 ```
 
 * multimedia fall back: indien mogelijk alt gebruiken om images te beschrijven.
+
 ```HTML  
 <img src="https://i.ibb.co/V35Kzg2/cover-born-a-crime.jpg" alt="Born A Crime"> 
 ```
